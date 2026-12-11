@@ -61,7 +61,7 @@ En Javascript
 ```
 let baliseNom = document.getElementById("nom")
 let nom = baliseNom.value
-console.log(nom
+console.log(nom)
 ```
 
 
